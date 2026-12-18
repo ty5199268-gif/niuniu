@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://niuniu-chuanmei-biannianshi-tl-d23f.vercel.app/sitemap.xml
+Sitemap: https://niuniu-chuanmei-biannianshi.vercel.app/sitemap.xml
